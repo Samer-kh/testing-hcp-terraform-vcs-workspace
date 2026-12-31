@@ -43,3 +43,8 @@ resource "aws_instance" "app_server" {
     Name = var.instance_name
   }
 }
+
+ output "instance_ami" {
+   description = "AMI used to create the EC2 instance."
+   value       = aws_instance.app_server.ami
+ }
